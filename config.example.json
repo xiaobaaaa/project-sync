@@ -1,0 +1,8 @@
+{
+  "mount": "/Volumes/ExampleShare",
+  "destination": "MyWorkspace",
+  "mapping": {
+    "Desktop/project/notes": "private/notes",
+    "Desktop/project/study": "research/study"
+  }
+}
